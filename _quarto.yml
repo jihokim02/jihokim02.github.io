@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/
+    - .nojekyll
+
+website:
+  title: "Jiho Kim"
+  site-url: "https://jihokim02.github.io"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: projects.qmd
+        text: Projects
+      - href: files/resume.pdf
+        text: Resume
+    right:
+      - icon: envelope
+        href: mailto:jihokim02@gmail.com
+        aria-label: Email
+      - icon: linkedin
+        href: https://www.linkedin.com/in/jihokim02/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/jihokim02
+        aria-label: GitHub
+  page-footer:
+    center: "Jiho Kim · Built with [Quarto](https://quarto.org) and R"
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false
