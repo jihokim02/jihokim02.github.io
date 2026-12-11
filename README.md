@@ -2,7 +2,7 @@
 
 Source code for my personal portfolio, built with [Quarto](https://quarto.org). The site is deployed on Netlify (connected to this repository) and on GitHub Pages.
 
-- Live site (GitHub Pages): https://jihokim02.github.io
+- Live site: https://jihokim02.netlify.app (also at https://jihokim02.github.io)
 - The rendered site is in `docs/`. Both Netlify and GitHub Pages serve this folder.
 
 ## How to update
