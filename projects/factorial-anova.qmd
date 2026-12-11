@@ -1,0 +1,47 @@
+---
+title: "Stimulant Dose × Outdoor Exposure"
+subtitle: "A 3×2 factorial experiment, then a second look at my own analysis"
+date: 2024-08-01
+description: "Designed a 3×2 factorial experiment with 150 simulated subjects and re-validated the two-way ANOVA."
+categories: [Experimental design, R, ANOVA]
+image: images/anova_qq.png
+---
+
+[Code on GitHub](https://github.com/jihokim02/stimulant_factorial_anova){.btn .btn-outline-primary .btn-sm}
+[Back to projects](../projects.qmd){.btn .btn-outline-secondary .btn-sm}
+
+## The question
+
+Do a stimulant and sitting outdoors change how fast people run 5 km? I designed a balanced experiment to test this, and later went back to check my original analysis the way an independent reviewer would.
+
+::: {.glance}
+
+| | |
+|:---|:---|
+| **Type** | UCLA STATS 101B course project, Aug 2024 (re-validation added in 2026) |
+| **Data** | 150 simulated subjects from The Islands (University of Queensland), 25 per treatment cell |
+| **Methods** | Two-way ANOVA, residual diagnostics, Cook's distance, rank-based tests, ANCOVA, power analysis |
+| **Tools** | R, R Markdown, ggplot2 |
+
+:::
+
+## What I found
+
+- **No significant treatment effects.** Stimulant dose (p = 0.64), outdoor exposure (p = 0.066), and their interaction (p = 0.80) were all non-significant.
+- **One subject drove the only near-significant result.** This subject ran 35.6 minutes slower (Cook's distance 0.33 vs. 0.04 for the next point). Without it, the outdoor effect moved from p = 0.066 to p = 0.12.
+- **Not significant does not mean no effect.** The observed outdoor difference was about 1.1 minutes, but the design could only detect about 1.9 minutes with 80% power.
+
+![Normal Q-Q plots of the residuals with (left) and without (right) the single outlier. The outlier alone breaks the normality assumption.](images/anova_qq.png)
+
+## How I did it
+
+1. Assigned 150 subjects to a balanced 3×2 design (dose 0, 10, 50 × outdoors yes/no) and measured the change in 5 km time.
+2. Fit a two-way ANOVA with interaction and checked baseline balance.
+3. Re-validated it: residual plots, Shapiro-Wilk and Brown-Forsythe tests, influence measures, a refit without the outlier, rank-based tests, and ANCOVA for baseline time and age.
+
+| Outdoor effect under each check | Subjects | p-value |
+|:---|---:|---:|
+| Two-way ANOVA (original) | 150 | 0.066 |
+| Without the outlier | 149 | 0.122 |
+| Wilcoxon rank-sum test | 150 | 0.092 |
+| ANCOVA (baseline time + age) | 150 | 0.070 |

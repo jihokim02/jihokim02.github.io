@@ -1,70 +1,130 @@
 ---
-title: "Jiho Kim"
-subtitle: "Statistics and Data Science @ UCLA · Risk analytics"
-image: images/profile.png
-about:
-  template: trestles
-  image-shape: round
-  image-width: 14em
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:jihokim02@gmail.com
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/jihokim02/
-    - icon: github
-      text: GitHub
-      href: https://github.com/jihokim02
-    - icon: file-earmark-pdf
-      text: Resume
-      href: files/resume.pdf
+title: ""
+pagetitle: "Jiho Kim"
+page-layout: full
 ---
 
-I'm studying Statistics and Data Science at UCLA, graduating in June 2027. I'm interested in risk analytics, especially market risk and credit risk, where statistics is used to measure and manage uncertainty.
+::: {.hero}
 
-## Education
+::: {.hero-photo}
+![](images/profile.png){fig-alt="Photo of Jiho Kim"}
+:::
 
-**University of California, Los Angeles** · Los Angeles, CA\
-B.S. in Statistics and Data Science · Expected June 2027
+::: {.hero-text}
+[Open to market risk, credit risk, and financial analyst roles]{.status-pill}
 
-- **Relevant coursework:** Linear Model, Monte Carlo Simulation, Data Analysis and Regression, Linear Algebra
-- **Relevant knowledge:** Value-at-Risk and Expected Shortfall, Credit Risk Modeling (PD, LGD, EAD), Fixed Income (Duration, Convexity, DV01), Option Greeks, Stress Testing
+# Hi, I'm Jiho Kim
 
-## Projects
+[Statistics & Data Science at UCLA · Risk Analytics]{.hero-role}
 
-**[30-Stock Portfolio VaR/ES Backtesting](https://github.com/jihokim02/market_risk_var_backtesting)** · Personal project, Sep 2026\
-Built three $500K equity portfolios (30 stocks, 5 sectors) and forecast daily 99% VaR and 97.5% ES with historical simulation, parametric normal, and EWMA models. Backtested 751 days with the Kupiec test and the Basel traffic light: EWMA was the best-calibrated model, and historical simulation showed a "ghost effect" after the April 2025 tariff shock.
+I use statistics to measure risk: forecasting losses, testing whether models hold up, and checking results the way a reviewer would. I'm graduating from UCLA in June 2027 and preparing for the FRM.
 
-**[Stimulant Dose × Outdoor Exposure](https://github.com/jihokim02/stimulant_factorial_anova)** · UCLA course project, Aug 2024\
-Designed a 3×2 factorial experiment with 150 simulated subjects and analyzed treatment effects with two-way ANOVA. Residual diagnostics and sensitivity testing showed that a single outlier drove the only near-significant result.
+::: {.hero-buttons}
+[See my projects](projects.qmd){.btn .btn-primary}
+[Resume](resume.qmd){.btn .btn-outline-dark}
+[GitHub](https://github.com/jihokim02){.btn .btn-outline-dark}
+[Contact](contact.qmd){.btn .btn-outline-dark}
+:::
+:::
 
-## Experience
+:::
 
-**Seocho District Office** · Seoul, South Korea\
-Administrative Assistant (Mandatory Military Service) · Sep 2024 to Jun 2026\
-Handled confidential records, official mail, and financial documents, maintaining data privacy, accuracy, and compliance in daily operations.
+::: {.section-wrap}
 
-**Jihochem Co., Ltd.** · Seoul, South Korea\
-Finance and Operations Intern · Jun 2023 to Aug 2023\
-Kept inventory records and transaction ledgers for polymer resins with Excel VBA macros (100+ supplier transactions), monitored crude oil, polymer, and USD/KRW prices to support purchasing decisions, and handled English correspondence with overseas suppliers.
+## What I work on {.section-title}
 
-## Activities
+::: {.focus-grid}
 
-**UCLA Korean Job Search Club** · Treasurer · Sep 2023 to Jun 2024\
-Managed a $5,000 annual budget, prepared financial reports, and monitored spending.
+::: {.focus-card}
+[01]{.focus-num}
 
-**Market News Analysis Group** · Member / Research Analyst · Sep 2023 to Jun 2024\
-Analyzed Bloomberg news on interest rates, inflation, and geopolitics, and how each event moved financial markets.
+### Market risk
 
-## Certifications
+Value-at-Risk and Expected Shortfall, backtesting with the Kupiec test and the Basel traffic light, EWMA volatility.
+:::
 
-- FRM (Financial Risk Manager) Part I Candidate, GARP · Exam November 2026
-- Bloomberg Finance Fundamentals Certificate
+::: {.focus-card}
+[02]{.focus-num}
 
-## Skills
+### Statistical modeling
 
-**Programming:** R, Python, SQL\
-**Tools:** Microsoft Excel (PivotTables), Word, PowerPoint, Tableau\
-**Languages:** Korean, English\
-**Interests:** Soccer, basketball, piano, violin, traveling, video editing
+Regression, ANOVA and experimental design, residual diagnostics, and robustness checks before trusting a result.
+:::
+
+::: {.focus-card}
+[03]{.focus-num}
+
+### Credit and fixed income
+
+PD, LGD, and EAD; duration, convexity, and DV01; option Greeks and stress testing.
+:::
+
+:::
+
+## Featured projects {.section-title}
+
+::: {.feature-grid}
+
+::: {.feature-card}
+![](projects/images/var_vs_returns.png){fig-alt="Daily returns against 99% VaR"}
+
+::: {.feature-body}
+[Market risk · Python]{.feature-tag}
+
+### 30-Stock Portfolio VaR/ES Backtesting
+
+Forecast daily 99% VaR and 97.5% ES for three $500K portfolios and backtested 751 days. EWMA was the best-calibrated model.
+
+[Read the case study →](projects/var-backtesting.qmd){.feature-link}
+:::
+:::
+
+::: {.feature-card}
+![](projects/images/anova_qq.png){fig-alt="Q-Q plots with and without an outlier"}
+
+::: {.feature-body}
+[Experimental design · R]{.feature-tag}
+
+### Stimulant Dose × Outdoor Exposure
+
+Designed a 3×2 factorial experiment with 150 subjects and found that one outlier drove the only near-significant result.
+
+[Read the case study →](projects/factorial-anova.qmd){.feature-link}
+:::
+:::
+
+:::
+
+## At a glance {.section-title}
+
+::: {.stat-grid}
+
+::: {.stat}
+[751]{.stat-num}
+trading days of VaR forecasts backtested
+:::
+
+::: {.stat}
+[30]{.stat-num}
+stocks across 5 sectors modeled
+:::
+
+::: {.stat}
+[150]{.stat-num}
+subjects in a factorial experiment
+:::
+
+::: {.stat}
+[$5K]{.stat-num}
+annual club budget managed
+:::
+
+:::
+
+## Toolkit {.section-title}
+
+::: {.chip-row}
+[R]{.chip} [Python]{.chip} [SQL]{.chip} [Excel (PivotTables, VBA)]{.chip} [Tableau]{.chip} [Quarto / R Markdown]{.chip} [Git and GitHub]{.chip}
+:::
+
+:::

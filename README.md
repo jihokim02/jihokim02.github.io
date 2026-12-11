@@ -10,7 +10,7 @@ Source code for my personal portfolio, built with [Quarto](https://quarto.org). 
 1. Install [R](https://cran.r-project.org/), [RStudio](https://posit.co/download/rstudio-desktop/), and [Quarto](https://quarto.org/docs/get-started/).
 2. Open `portfolio.Rproj` in RStudio and edit the `.qmd` files.
 3. Render the site from the RStudio **Build** tab (**Render Website**), or run `quarto render` in the terminal. The finished site is written to `docs/`.
-4. Commit and push to GitHub. Netlify updates the site automatically.
+4. Commit and push to GitHub. Netlify publishes the `docs/` folder automatically (see `netlify.toml`).
 
 ## Project structure
 

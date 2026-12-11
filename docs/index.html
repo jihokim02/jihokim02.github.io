@@ -41,11 +41,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-eefe0d03975fef820378fa8cf7e697cb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2f26042ee04390a409193c36bb3e8631.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,12 +74,13 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -96,6 +98,10 @@ ul.task-list li input[type="checkbox"] {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
@@ -103,23 +109,22 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./files/resume.pdf"> 
+    <a class="nav-link" href="./resume.html"> 
 <span class="menu-text">Resume</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./contact.html"> 
+<span class="menu-text">Contact</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="mailto:jihokim02@gmail.com"> <i class="bi bi-envelope" role="img" aria-label="Email">
+    <a class="nav-link" href="https://github.com/jihokim02"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://www.linkedin.com/in/jihokim02/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/jihokim02"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -132,97 +137,123 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-trestles">
-  <div class="about-entity">
-    <img src="images/profile.png" class="about-image
-  round " style="height: 14em; width: 14em;">
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Jiho Kim</h1>
-<p class="subtitle lead">Statistics and Data Science @ UCLA · Risk analytics</p>
-</div>
-<div class="quarto-title-meta">
-  </div>
-</header>
-    <div class="about-links">
-  <a href="mailto:jihokim02@gmail.com" class="about-link" rel="" target="">
-    <i class="bi bi-envelope"></i>
-     <span class="about-link-text">Email</span>
-  </a>
-  <a href="https://www.linkedin.com/in/jihokim02/" class="about-link" rel="" target="">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">LinkedIn</span>
-  </a>
-  <a href="https://github.com/jihokim02" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-  <a href="/files/resume.pdf" class="about-link" rel="" target="">
-    <i class="bi bi-file-earmark-pdf"></i>
-     <span class="about-link-text">Resume</span>
-  </a>
-</div>
-  </div>
-  <div class="about-contents"><main class="content" id="quarto-document-content" tabindex="-1">
-<p>I’m studying Statistics and Data Science at UCLA, graduating in June 2027. I’m interested in risk analytics, especially market risk and credit risk, where statistics is used to measure and manage uncertainty.</p>
-<section id="education" class="level2">
-<h2 data-anchor-id="education">Education</h2>
-<p><strong>University of California, Los Angeles</strong> · Los Angeles, CA<br>
-B.S. in Statistics and Data Science · Expected June 2027</p>
-<ul>
-<li><strong>Relevant coursework:</strong> Linear Model, Monte Carlo Simulation, Data Analysis and Regression, Linear Algebra</li>
-<li><strong>Relevant knowledge:</strong> Value-at-Risk and Expected Shortfall, Credit Risk Modeling (PD, LGD, EAD), Fixed Income (Duration, Convexity, DV01), Option Greeks, Stress Testing</li>
-</ul>
-</section>
-<section id="projects" class="level2">
-<h2 data-anchor-id="projects">Projects</h2>
-<p><strong><a href="https://github.com/jihokim02/market_risk_var_backtesting">30-Stock Portfolio VaR/ES Backtesting</a></strong> · Personal project, Sep 2026<br>
-Built three $500K equity portfolios (30 stocks, 5 sectors) and forecast daily 99% VaR and 97.5% ES with historical simulation, parametric normal, and EWMA models. Backtested 751 days with the Kupiec test and the Basel traffic light: EWMA was the best-calibrated model, and historical simulation showed a “ghost effect” after the April 2025 tariff shock.</p>
-<p><strong><a href="https://github.com/jihokim02/stimulant_factorial_anova">Stimulant Dose × Outdoor Exposure</a></strong> · UCLA course project, Aug 2024<br>
-Designed a 3×2 factorial experiment with 150 simulated subjects and analyzed treatment effects with two-way ANOVA. Residual diagnostics and sensitivity testing showed that a single outlier drove the only near-significant result.</p>
-</section>
-<section id="experience" class="level2">
-<h2 data-anchor-id="experience">Experience</h2>
-<p><strong>Seocho District Office</strong> · Seoul, South Korea<br>
-Administrative Assistant (Mandatory Military Service) · Sep 2024 to Jun 2026<br>
-Handled confidential records, official mail, and financial documents, maintaining data privacy, accuracy, and compliance in daily operations.</p>
-<p><strong>Jihochem Co., Ltd.</strong> · Seoul, South Korea<br>
-Finance and Operations Intern · Jun 2023 to Aug 2023<br>
-Kept inventory records and transaction ledgers for polymer resins with Excel VBA macros (100+ supplier transactions), monitored crude oil, polymer, and USD/KRW prices to support purchasing decisions, and handled English correspondence with overseas suppliers.</p>
-</section>
-<section id="activities" class="level2">
-<h2 data-anchor-id="activities">Activities</h2>
-<p><strong>UCLA Korean Job Search Club</strong> · Treasurer · Sep 2023 to Jun 2024<br>
-Managed a $5,000 annual budget, prepared financial reports, and monitored spending.</p>
-<p><strong>Market News Analysis Group</strong> · Member / Research Analyst · Sep 2023 to Jun 2024<br>
-Analyzed Bloomberg news on interest rates, inflation, and geopolitics, and how each event moved financial markets.</p>
-</section>
-<section id="certifications" class="level2">
-<h2 data-anchor-id="certifications">Certifications</h2>
-<ul>
-<li>FRM (Financial Risk Manager) Part I Candidate, GARP · Exam November 2026</li>
-<li>Bloomberg Finance Fundamentals Certificate</li>
-</ul>
-</section>
-<section id="skills" class="level2">
-<h2 data-anchor-id="skills">Skills</h2>
-<p><strong>Programming:</strong> R, Python, SQL<br>
-<strong>Tools:</strong> Microsoft Excel (PivotTables), Word, PowerPoint, Tableau<br>
-<strong>Languages:</strong> Korean, English<br>
-<strong>Interests:</strong> Soccer, basketball, piano, violin, traveling, video editing</p>
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
-</section>
-</main></div>
+
+
+<div class="hero">
+<div class="hero-photo">
+<p><img src="images/profile.png" class="img-fluid" alt="Photo of Jiho Kim"></p>
 </div>
- <!-- /main -->
+<div class="hero-text">
+<p><span class="status-pill">Open to market risk, credit risk, and financial analyst roles</span></p>
+<section id="hi-im-jiho-kim" class="level1">
+<h1>Hi, I’m Jiho Kim</h1>
+<p><span class="hero-role">Statistics &amp; Data Science at UCLA · Risk Analytics</span></p>
+<p>I use statistics to measure risk: forecasting losses, testing whether models hold up, and checking results the way a reviewer would. I’m graduating from UCLA in June 2027 and preparing for the FRM.</p>
+<div class="hero-buttons">
+<p><a href="./projects.html" class="btn btn-primary">See my projects</a> <a href="./resume.html" class="btn btn-outline-dark">Resume</a> <a href="https://github.com/jihokim02" class="btn btn-outline-dark">GitHub</a> <a href="./contact.html" class="btn btn-outline-dark">Contact</a></p>
+</div>
+</section>
+</div>
+</div>
+<div class="section-wrap">
+<section id="what-i-work-on" class="level2 section-title">
+<h2 class="section-title anchored" data-anchor-id="what-i-work-on">What I work on</h2>
+<div class="focus-grid">
+<div class="focus-card">
+<p><span class="focus-num">01</span></p>
+<section id="market-risk" class="level3">
+<h3 class="anchored" data-anchor-id="market-risk">Market risk</h3>
+<p>Value-at-Risk and Expected Shortfall, backtesting with the Kupiec test and the Basel traffic light, EWMA volatility.</p>
+</section>
+</div>
+<div class="focus-card">
+<p><span class="focus-num">02</span></p>
+<section id="statistical-modeling" class="level3">
+<h3 class="anchored" data-anchor-id="statistical-modeling">Statistical modeling</h3>
+<p>Regression, ANOVA and experimental design, residual diagnostics, and robustness checks before trusting a result.</p>
+</section>
+</div>
+<div class="focus-card">
+<p><span class="focus-num">03</span></p>
+<section id="credit-and-fixed-income" class="level3">
+<h3 class="anchored" data-anchor-id="credit-and-fixed-income">Credit and fixed income</h3>
+<p>PD, LGD, and EAD; duration, convexity, and DV01; option Greeks and stress testing.</p>
+</section>
+</div>
+</div>
+</section>
+<section id="featured-projects" class="level2 section-title">
+<h2 class="section-title anchored" data-anchor-id="featured-projects">Featured projects</h2>
+<div class="feature-grid">
+<div class="feature-card">
+<p><img src="projects/images/var_vs_returns.png" class="img-fluid" alt="Daily returns against 99% VaR"></p>
+<div class="feature-body">
+<p><span class="feature-tag">Market risk · Python</span></p>
+<section id="stock-portfolio-vares-backtesting" class="level3">
+<h3 class="anchored" data-anchor-id="stock-portfolio-vares-backtesting">30-Stock Portfolio VaR/ES Backtesting</h3>
+<p>Forecast daily 99% VaR and 97.5% ES for three $500K portfolios and backtested 751 days. EWMA was the best-calibrated model.</p>
+<p><a href="./projects/var-backtesting.html" class="feature-link">Read the case study →</a></p>
+</section>
+</div>
+</div>
+<div class="feature-card">
+<p><img src="projects/images/anova_qq.png" class="img-fluid" alt="Q-Q plots with and without an outlier"></p>
+<div class="feature-body">
+<p><span class="feature-tag">Experimental design · R</span></p>
+<section id="stimulant-dose-outdoor-exposure" class="level3">
+<h3 class="anchored" data-anchor-id="stimulant-dose-outdoor-exposure">Stimulant Dose × Outdoor Exposure</h3>
+<p>Designed a 3×2 factorial experiment with 150 subjects and found that one outlier drove the only near-significant result.</p>
+<p><a href="./projects/factorial-anova.html" class="feature-link">Read the case study →</a></p>
+</section>
+</div>
+</div>
+</div>
+</section>
+<section id="at-a-glance" class="level2 section-title">
+<h2 class="section-title anchored" data-anchor-id="at-a-glance">At a glance</h2>
+<div class="stat-grid">
+<div class="stat">
+<p><span class="stat-num">751</span> trading days of VaR forecasts backtested</p>
+</div>
+<div class="stat">
+<p><span class="stat-num">30</span> stocks across 5 sectors modeled</p>
+</div>
+<div class="stat">
+<p><span class="stat-num">150</span> subjects in a factorial experiment</p>
+</div>
+<div class="stat">
+<p><span class="stat-num">$5K</span> annual club budget managed</p>
+</div>
+</div>
+</section>
+<section id="toolkit" class="level2 section-title">
+<h2 class="section-title anchored" data-anchor-id="toolkit">Toolkit</h2>
+<div class="chip-row">
+<p><span class="chip">R</span> <span class="chip">Python</span> <span class="chip">SQL</span> <span class="chip">Excel (PivotTables, VBA)</span> <span class="chip">Tableau</span> <span class="chip">Quarto / R Markdown</span> <span class="chip">Git and GitHub</span></p>
+</div>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -287,7 +318,7 @@ Analyzed Bloomberg news on interest rates, inflation, and geopolitics, and how e
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/jihokim02\.github\.io");
+        var filterRegex = new RegExp("https:\/\/jihokim02\.netlify\.app");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -694,18 +725,19 @@ Analyzed Bloomberg news on interest rates, inflation, and geopolitics, and how e
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>© 2026 Jiho Kim</p>
+</div>   
     <div class="nav-footer-center">
-<p>Jiho Kim · Built with <a href="https://quarto.org">Quarto</a> and R</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p>Built with <a href="https://quarto.org">Quarto</a></p>
+</div>
   </div>
 </footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

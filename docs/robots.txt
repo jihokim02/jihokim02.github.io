@@ -1,1 +1,1 @@
-Sitemap: https://jihokim02.github.io/sitemap.xml
+Sitemap: https://jihokim02.netlify.app/sitemap.xml

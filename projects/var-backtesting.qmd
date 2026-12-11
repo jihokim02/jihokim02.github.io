@@ -1,0 +1,46 @@
+---
+title: "30-Stock Portfolio VaR/ES Backtesting"
+subtitle: "Which market risk model actually predicts large losses?"
+date: 2026-09-01
+description: "Forecast daily 99% VaR and 97.5% ES for three $500K portfolios and backtested 751 days of forecasts."
+categories: [Market risk, Python, Backtesting]
+image: images/var_vs_returns.png
+---
+
+[Code on GitHub](https://github.com/jihokim02/market_risk_var_backtesting){.btn .btn-outline-primary .btn-sm}
+[Back to projects](../projects.qmd){.btn .btn-outline-secondary .btn-sm}
+
+## The question
+
+A Value-at-Risk model is only useful if its forecasts hold up when markets move. I built three equity portfolios and tested how well three standard VaR models predicted their daily losses, including through the April 2025 tariff shock.
+
+::: {.glance}
+
+| | |
+|:---|:---|
+| **Type** | Personal project, Sep 2026 |
+| **Data** | Daily prices for 30 U.S. stocks in 5 sectors and SPY, 2021 to 2026 (Yahoo Finance) |
+| **Methods** | Historical simulation, parametric normal, EWMA (λ = 0.94); Kupiec test; Basel traffic light |
+| **Tools** | Python (pandas, NumPy, SciPy, matplotlib) |
+
+:::
+
+## What I found
+
+- **EWMA was the best-calibrated model.** Its number of VaR breaches was closest to the expected 7.5 in all three portfolios, and none of the nine models was rejected by the Kupiec test.
+- **Historical simulation reacts slowly.** After the April 2025 shock, its VaR stayed high for a full year until the shock days left the 250-day window. EWMA jumped right away and returned to normal in about three months.
+- **Optimization did not beat simple diversification.** The Max Sharpe portfolio had the same Sharpe ratio (1.39) as the Equal Weight portfolio.
+
+![Daily returns of the Equal Weight portfolio against each model's 99% VaR. The EWMA line (green) reacts to the April 2025 shock much faster than historical simulation (blue).](images/var_vs_returns.png)
+
+## How I did it
+
+1. Built Equal Weight, Minimum Variance, and Max Sharpe portfolios ($500K each, long-only, max 10% per stock, rebalanced quarterly using only past data).
+2. Forecast 1-day 99% VaR and 97.5% ES with each model on a rolling 250-day window.
+3. Backtested 751 days: counted breaches, ran the Kupiec proportion-of-failures test, and placed each model in the Basel traffic light zones.
+
+| VaR breaches (expected 7.5) | Historical simulation | Parametric normal | EWMA |
+|:---|---:|---:|---:|
+| Equal Weight | 12 | 11 | 10 |
+| Minimum Variance | 11 | 10 | 9 |
+| Max Sharpe | 9 | 5 | 8 |

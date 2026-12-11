@@ -1,11 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jihokim02.github.io/index.html</loc>
-    <lastmod>2026-12-01T06:18:34.271Z</lastmod>
+    <loc>https://jihokim02.netlify.app/contact.html</loc>
+    <lastmod>2026-12-11T04:47:37.574Z</lastmod>
   </url>
   <url>
-    <loc>https://jihokim02.github.io/projects.html</loc>
-    <lastmod>2026-12-01T06:18:34.272Z</lastmod>
+    <loc>https://jihokim02.netlify.app/about.html</loc>
+    <lastmod>2026-12-11T04:47:09.883Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jihokim02.netlify.app/projects.html</loc>
+    <lastmod>2026-12-11T04:47:09.886Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jihokim02.netlify.app/projects/var-backtesting.html</loc>
+    <lastmod>2026-12-02T02:56:35.482Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jihokim02.netlify.app/projects/factorial-anova.html</loc>
+    <lastmod>2026-12-02T02:56:35.482Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jihokim02.netlify.app/resume.html</loc>
+    <lastmod>2026-12-11T04:47:09.884Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jihokim02.netlify.app/index.html</loc>
+    <lastmod>2026-12-11T04:47:09.882Z</lastmod>
   </url>
 </urlset>

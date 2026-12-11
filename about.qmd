@@ -1,0 +1,87 @@
+---
+title: "About"
+---
+
+::: {.lead}
+I'm a Statistics and Data Science student at UCLA (B.S. expected June 2027). I'm most interested in risk analytics, especially market risk and credit risk, where statistics is used to measure and manage uncertainty.
+:::
+
+## Education
+
+::: {.timeline}
+
+::: {.tl-item}
+[Expected Jun 2027]{.tl-date}
+
+### University of California, Los Angeles
+B.S. in Statistics and Data Science · Los Angeles, CA
+
+- **Coursework:** Linear Model, Monte Carlo Simulation, Data Analysis and Regression, Linear Algebra
+- **Relevant knowledge:** Value-at-Risk and Expected Shortfall, Credit Risk Modeling (PD, LGD, EAD), Fixed Income (Duration, Convexity, DV01), Option Greeks, Stress Testing
+:::
+
+:::
+
+## Experience
+
+::: {.timeline}
+
+::: {.tl-item}
+[Sep 2024 – Jun 2026]{.tl-date}
+
+### Seocho District Office
+Administrative Assistant (Mandatory Military Service) · Seoul, South Korea
+
+- Handled confidential records, official mail, and financial documents, maintaining data privacy, accuracy, and compliance in daily operations.
+:::
+
+::: {.tl-item}
+[Jun 2023 – Aug 2023]{.tl-date}
+
+### Jihochem Co., Ltd.
+Finance & Operations Intern · Seoul, South Korea
+
+- Maintained inventory records and transaction ledgers for polymer resins using Excel VBA macros, processing 100+ supplier transactions.
+- Monitored crude oil and polymer spot prices and USD/KRW exchange rates to support cross-border purchasing decisions.
+- Managed English correspondence with overseas suppliers and interpreted Korean-English calls.
+:::
+
+:::
+
+## Activities
+
+::: {.timeline}
+
+::: {.tl-item}
+[Sep 2023 – Jun 2024]{.tl-date}
+
+### UCLA Korean Job Search Club
+Treasurer · Los Angeles, CA
+
+- Managed a $5,000 annual budget, prepared financial reports, and monitored spending.
+:::
+
+::: {.tl-item}
+[Sep 2023 – Jun 2024]{.tl-date}
+
+### Market News Analysis Group
+Member / Research Analyst · Los Angeles, CA
+
+- Analyzed Bloomberg news on interest rates, inflation, and geopolitics, and how each event moved financial markets.
+:::
+
+:::
+
+## Certifications
+
+- **FRM (Financial Risk Manager) Part I Candidate**, GARP · Exam November 2026
+- **Bloomberg Finance Fundamentals Certificate**
+
+## Skills and interests
+
+::: {.chip-row}
+[R]{.chip} [Python]{.chip} [SQL]{.chip} [Excel (PivotTables)]{.chip} [Word]{.chip} [PowerPoint]{.chip} [Tableau]{.chip}
+:::
+
+**Languages:** Korean, English\
+**Interests:** Soccer, basketball, piano, violin, traveling, video editing

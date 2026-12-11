@@ -7,30 +7,33 @@ project:
 
 website:
   title: "Jiho Kim"
-  site-url: "https://jihokim02.github.io"
+  site-url: "https://jihokim02.netlify.app"
   navbar:
     left:
       - href: index.qmd
+        text: Home
+      - href: about.qmd
         text: About
       - href: projects.qmd
         text: Projects
-      - href: files/resume.pdf
+      - href: resume.qmd
         text: Resume
+      - href: contact.qmd
+        text: Contact
     right:
-      - icon: envelope
-        href: mailto:jihokim02@gmail.com
-        aria-label: Email
-      - icon: linkedin
-        href: https://www.linkedin.com/in/jihokim02/
-        aria-label: LinkedIn
       - icon: github
         href: https://github.com/jihokim02
         aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/jihokim02/
+        aria-label: LinkedIn
   page-footer:
-    center: "Jiho Kim · Built with [Quarto](https://quarto.org) and R"
+    left: "© 2026 Jiho Kim"
+    right: "Built with [Quarto](https://quarto.org)"
 
 format:
   html:
-    theme: flatly
+    theme: cosmo
     css: styles.css
     toc: false
+    smooth-scroll: true

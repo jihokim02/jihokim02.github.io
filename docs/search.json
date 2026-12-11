@@ -1,72 +1,156 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jiho Kim",
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
     "section": "",
-    "text": "I’m studying Statistics and Data Science at UCLA, graduating in June 2027. I’m interested in risk analytics, especially market risk and credit risk, where statistics is used to measure and manage uncertainty."
+    "text": "I’m happy to talk about risk analytics roles, projects, or anything on this site. Email is the fastest way to reach me.\n\n\n\n\n\nEmail\njihokim02@gmail.com\n\n\n\n\n\nLinkedIn\nlinkedin.com/in/jihokim02\n\n\n\n\n\nGitHub\ngithub.com/jihokim02\n\n\n\nBased in Los Angeles, CA."
   },
   {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Jiho Kim",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m a Statistics and Data Science student at UCLA (B.S. expected June 2027). I’m most interested in risk analytics, especially market risk and credit risk, where statistics is used to measure and manage uncertainty."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
     "section": "Education",
-    "text": "Education\nUniversity of California, Los Angeles · Los Angeles, CA\nB.S. in Statistics and Data Science · Expected June 2027\n\nRelevant coursework: Linear Model, Monte Carlo Simulation, Data Analysis and Regression, Linear Algebra\nRelevant knowledge: Value-at-Risk and Expected Shortfall, Credit Risk Modeling (PD, LGD, EAD), Fixed Income (Duration, Convexity, DV01), Option Greeks, Stress Testing"
+    "text": "Education\n\n\nExpected Jun 2027\n\nUniversity of California, Los Angeles\nB.S. in Statistics and Data Science · Los Angeles, CA\n\nCoursework: Linear Model, Monte Carlo Simulation, Data Analysis and Regression, Linear Algebra\nRelevant knowledge: Value-at-Risk and Expected Shortfall, Credit Risk Modeling (PD, LGD, EAD), Fixed Income (Duration, Convexity, DV01), Option Greeks, Stress Testing"
   },
   {
-    "objectID": "index.html#projects",
-    "href": "index.html#projects",
-    "title": "Jiho Kim",
-    "section": "Projects",
-    "text": "Projects\n30-Stock Portfolio VaR/ES Backtesting · Personal project, Sep 2026\nBuilt three $500K equity portfolios (30 stocks, 5 sectors) and forecast daily 99% VaR and 97.5% ES with historical simulation, parametric normal, and EWMA models. Backtested 751 days with the Kupiec test and the Basel traffic light: EWMA was the best-calibrated model, and historical simulation showed a “ghost effect” after the April 2025 tariff shock.\nStimulant Dose × Outdoor Exposure · UCLA course project, Aug 2024\nDesigned a 3×2 factorial experiment with 150 simulated subjects and analyzed treatment effects with two-way ANOVA. Residual diagnostics and sensitivity testing showed that a single outlier drove the only near-significant result."
-  },
-  {
-    "objectID": "index.html#experience",
-    "href": "index.html#experience",
-    "title": "Jiho Kim",
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "About",
     "section": "Experience",
-    "text": "Experience\nSeocho District Office · Seoul, South Korea\nAdministrative Assistant (Mandatory Military Service) · Sep 2024 to Jun 2026\nHandled confidential records, official mail, and financial documents, maintaining data privacy, accuracy, and compliance in daily operations.\nJihochem Co., Ltd. · Seoul, South Korea\nFinance and Operations Intern · Jun 2023 to Aug 2023\nKept inventory records and transaction ledgers for polymer resins with Excel VBA macros (100+ supplier transactions), monitored crude oil, polymer, and USD/KRW prices to support purchasing decisions, and handled English correspondence with overseas suppliers."
+    "text": "Experience\n\n\nSep 2024 – Jun 2026\n\nSeocho District Office\nAdministrative Assistant (Mandatory Military Service) · Seoul, South Korea\n\nHandled confidential records, official mail, and financial documents, maintaining data privacy, accuracy, and compliance in daily operations.\n\n\n\n\nJun 2023 – Aug 2023\n\nJihochem Co., Ltd.\nFinance & Operations Intern · Seoul, South Korea\n\nMaintained inventory records and transaction ledgers for polymer resins using Excel VBA macros, processing 100+ supplier transactions.\nMonitored crude oil and polymer spot prices and USD/KRW exchange rates to support cross-border purchasing decisions.\nManaged English correspondence with overseas suppliers and interpreted Korean-English calls."
   },
   {
-    "objectID": "index.html#activities",
-    "href": "index.html#activities",
-    "title": "Jiho Kim",
+    "objectID": "about.html#activities",
+    "href": "about.html#activities",
+    "title": "About",
     "section": "Activities",
-    "text": "Activities\nUCLA Korean Job Search Club · Treasurer · Sep 2023 to Jun 2024\nManaged a $5,000 annual budget, prepared financial reports, and monitored spending.\nMarket News Analysis Group · Member / Research Analyst · Sep 2023 to Jun 2024\nAnalyzed Bloomberg news on interest rates, inflation, and geopolitics, and how each event moved financial markets."
+    "text": "Activities\n\n\nSep 2023 – Jun 2024\n\nUCLA Korean Job Search Club\nTreasurer · Los Angeles, CA\n\nManaged a $5,000 annual budget, prepared financial reports, and monitored spending.\n\n\n\n\nSep 2023 – Jun 2024\n\nMarket News Analysis Group\nMember / Research Analyst · Los Angeles, CA\n\nAnalyzed Bloomberg news on interest rates, inflation, and geopolitics, and how each event moved financial markets."
   },
   {
-    "objectID": "index.html#certifications",
-    "href": "index.html#certifications",
-    "title": "Jiho Kim",
+    "objectID": "about.html#certifications",
+    "href": "about.html#certifications",
+    "title": "About",
     "section": "Certifications",
     "text": "Certifications\n\nFRM (Financial Risk Manager) Part I Candidate, GARP · Exam November 2026\nBloomberg Finance Fundamentals Certificate"
   },
   {
-    "objectID": "index.html#skills",
-    "href": "index.html#skills",
-    "title": "Jiho Kim",
-    "section": "Skills",
-    "text": "Skills\nProgramming: R, Python, SQL\nTools: Microsoft Excel (PivotTables), Word, PowerPoint, Tableau\nLanguages: Korean, English\nInterests: Soccer, basketball, piano, violin, traveling, video editing"
+    "objectID": "about.html#skills-and-interests",
+    "href": "about.html#skills-and-interests",
+    "title": "About",
+    "section": "Skills and interests",
+    "text": "Skills and interests\n\nR Python SQL Excel (PivotTables) Word PowerPoint Tableau\n\nLanguages: Korean, English\nInterests: Soccer, basketball, piano, violin, traveling, video editing"
   },
   {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Personal project · Sep 2026\n\nBuilt three $500K equity portfolios (30 stocks, 5 sectors) and forecast daily 99% VaR and 97.5% ES using historical simulation, parametric normal, and EWMA models.\nBacktested 751 days of VaR forecasts with the Kupiec test and the Basel traffic light, identifying EWMA as the best-calibrated model and a “ghost effect” in historical simulation after the April 2025 tariff shock.\n\nView code on GitHub"
+    "text": "Work in market risk and statistical analysis. Each project page has the question, what I found, a key figure, and a link to the code.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n30-Stock Portfolio VaR/ES Backtesting\n\n\nWhich market risk model actually predicts large losses?\n\n\n\nMarket risk\n\nPython\n\nBacktesting\n\n\n\nForecast daily 99% VaR and 97.5% ES for three $500K portfolios and backtested 751 days of forecasts.\n\n\n\n\n\n\n\n\n\n\n\n\nStimulant Dose × Outdoor Exposure\n\n\nA 3×2 factorial experiment, then a second look at my own analysis\n\n\n\nExperimental design\n\nR\n\nANOVA\n\n\n\nDesigned a 3×2 factorial experiment with 150 simulated subjects and re-validated the two-way ANOVA.\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "projects.html#stock-portfolio-vares-backtesting",
-    "href": "projects.html#stock-portfolio-vares-backtesting",
-    "title": "Projects",
+    "objectID": "projects/var-backtesting.html",
+    "href": "projects/var-backtesting.html",
+    "title": "30-Stock Portfolio VaR/ES Backtesting",
     "section": "",
-    "text": "Personal project · Sep 2026\n\nBuilt three $500K equity portfolios (30 stocks, 5 sectors) and forecast daily 99% VaR and 97.5% ES using historical simulation, parametric normal, and EWMA models.\nBacktested 751 days of VaR forecasts with the Kupiec test and the Basel traffic light, identifying EWMA as the best-calibrated model and a “ghost effect” in historical simulation after the April 2025 tariff shock.\n\nView code on GitHub"
+    "text": "Code on GitHub Back to projects"
   },
   {
-    "objectID": "projects.html#stimulant-dose-outdoor-exposure",
-    "href": "projects.html#stimulant-dose-outdoor-exposure",
-    "title": "Projects",
-    "section": "Stimulant Dose × Outdoor Exposure",
-    "text": "Stimulant Dose × Outdoor Exposure\nUCLA course project · Aug 2024\n\nDesigned a 3×2 factorial experiment with 150 simulated subjects and analyzed treatment effects using two-way ANOVA.\nRe-validated the analysis through residual diagnostics and sensitivity testing, finding that a single outlier drove the only near-significant result.\n\nView code on GitHub"
+    "objectID": "projects/var-backtesting.html#the-question",
+    "href": "projects/var-backtesting.html#the-question",
+    "title": "30-Stock Portfolio VaR/ES Backtesting",
+    "section": "The question",
+    "text": "The question\nA Value-at-Risk model is only useful if its forecasts hold up when markets move. I built three equity portfolios and tested how well three standard VaR models predicted their daily losses, including through the April 2025 tariff shock.\n\n\n\n\n\n\n\n\nType\nPersonal project, Sep 2026\n\n\nData\nDaily prices for 30 U.S. stocks in 5 sectors and SPY, 2021 to 2026 (Yahoo Finance)\n\n\nMethods\nHistorical simulation, parametric normal, EWMA (λ = 0.94); Kupiec test; Basel traffic light\n\n\nTools\nPython (pandas, NumPy, SciPy, matplotlib)"
+  },
+  {
+    "objectID": "projects/var-backtesting.html#what-i-found",
+    "href": "projects/var-backtesting.html#what-i-found",
+    "title": "30-Stock Portfolio VaR/ES Backtesting",
+    "section": "What I found",
+    "text": "What I found\n\nEWMA was the best-calibrated model. Its number of VaR breaches was closest to the expected 7.5 in all three portfolios, and none of the nine models was rejected by the Kupiec test.\nHistorical simulation reacts slowly. After the April 2025 shock, its VaR stayed high for a full year until the shock days left the 250-day window. EWMA jumped right away and returned to normal in about three months.\nOptimization did not beat simple diversification. The Max Sharpe portfolio had the same Sharpe ratio (1.39) as the Equal Weight portfolio.\n\n\n\n\nDaily returns of the Equal Weight portfolio against each model’s 99% VaR. The EWMA line (green) reacts to the April 2025 shock much faster than historical simulation (blue)."
+  },
+  {
+    "objectID": "projects/var-backtesting.html#how-i-did-it",
+    "href": "projects/var-backtesting.html#how-i-did-it",
+    "title": "30-Stock Portfolio VaR/ES Backtesting",
+    "section": "How I did it",
+    "text": "How I did it\n\nBuilt Equal Weight, Minimum Variance, and Max Sharpe portfolios ($500K each, long-only, max 10% per stock, rebalanced quarterly using only past data).\nForecast 1-day 99% VaR and 97.5% ES with each model on a rolling 250-day window.\nBacktested 751 days: counted breaches, ran the Kupiec proportion-of-failures test, and placed each model in the Basel traffic light zones.\n\n\n\n\n\n\n\n\n\n\nVaR breaches (expected 7.5)\nHistorical simulation\nParametric normal\nEWMA\n\n\n\n\nEqual Weight\n12\n11\n10\n\n\nMinimum Variance\n11\n10\n9\n\n\nMax Sharpe\n9\n5\n8"
+  },
+  {
+    "objectID": "projects/factorial-anova.html",
+    "href": "projects/factorial-anova.html",
+    "title": "Stimulant Dose × Outdoor Exposure",
+    "section": "",
+    "text": "Code on GitHub Back to projects"
+  },
+  {
+    "objectID": "projects/factorial-anova.html#the-question",
+    "href": "projects/factorial-anova.html#the-question",
+    "title": "Stimulant Dose × Outdoor Exposure",
+    "section": "The question",
+    "text": "The question\nDo a stimulant and sitting outdoors change how fast people run 5 km? I designed a balanced experiment to test this, and later went back to check my original analysis the way an independent reviewer would.\n\n\n\n\n\n\n\n\nType\nUCLA STATS 101B course project, Aug 2024 (re-validation added in 2026)\n\n\nData\n150 simulated subjects from The Islands (University of Queensland), 25 per treatment cell\n\n\nMethods\nTwo-way ANOVA, residual diagnostics, Cook’s distance, rank-based tests, ANCOVA, power analysis\n\n\nTools\nR, R Markdown, ggplot2"
+  },
+  {
+    "objectID": "projects/factorial-anova.html#what-i-found",
+    "href": "projects/factorial-anova.html#what-i-found",
+    "title": "Stimulant Dose × Outdoor Exposure",
+    "section": "What I found",
+    "text": "What I found\n\nNo significant treatment effects. Stimulant dose (p = 0.64), outdoor exposure (p = 0.066), and their interaction (p = 0.80) were all non-significant.\nOne subject drove the only near-significant result. This subject ran 35.6 minutes slower (Cook’s distance 0.33 vs. 0.04 for the next point). Without it, the outdoor effect moved from p = 0.066 to p = 0.12.\nNot significant does not mean no effect. The observed outdoor difference was about 1.1 minutes, but the design could only detect about 1.9 minutes with 80% power.\n\n\n\n\nNormal Q-Q plots of the residuals with (left) and without (right) the single outlier. The outlier alone breaks the normality assumption."
+  },
+  {
+    "objectID": "projects/factorial-anova.html#how-i-did-it",
+    "href": "projects/factorial-anova.html#how-i-did-it",
+    "title": "Stimulant Dose × Outdoor Exposure",
+    "section": "How I did it",
+    "text": "How I did it\n\nAssigned 150 subjects to a balanced 3×2 design (dose 0, 10, 50 × outdoors yes/no) and measured the change in 5 km time.\nFit a two-way ANOVA with interaction and checked baseline balance.\nRe-validated it: residual plots, Shapiro-Wilk and Brown-Forsythe tests, influence measures, a refit without the outlier, rank-based tests, and ANCOVA for baseline time and age.\n\n\n\n\nOutdoor effect under each check\nSubjects\np-value\n\n\n\n\nTwo-way ANOVA (original)\n150\n0.066\n\n\nWithout the outlier\n149\n0.122\n\n\nWilcoxon rank-sum test\n150\n0.092\n\n\nANCOVA (baseline time + age)\n150\n0.070"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download PDF\n\n\n\n\nIf the resume does not show above, open the PDF directly."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Jiho Kim",
+    "section": "",
+    "text": "Open to market risk, credit risk, and financial analyst roles\n\n\nStatistics & Data Science at UCLA · Risk Analytics\nI use statistics to measure risk: forecasting losses, testing whether models hold up, and checking results the way a reviewer would. I’m graduating from UCLA in June 2027 and preparing for the FRM.\n\nSee my projects Resume GitHub Contact"
+  },
+  {
+    "objectID": "index.html#what-i-work-on",
+    "href": "index.html#what-i-work-on",
+    "title": "Hi, I’m Jiho Kim",
+    "section": "What I work on",
+    "text": "What I work on\n\n\n01\n\nMarket risk\nValue-at-Risk and Expected Shortfall, backtesting with the Kupiec test and the Basel traffic light, EWMA volatility.\n\n\n\n02\n\nStatistical modeling\nRegression, ANOVA and experimental design, residual diagnostics, and robustness checks before trusting a result.\n\n\n\n03\n\nCredit and fixed income\nPD, LGD, and EAD; duration, convexity, and DV01; option Greeks and stress testing."
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Hi, I’m Jiho Kim",
+    "section": "Featured projects",
+    "text": "Featured projects\n\n\n\n\nMarket risk · Python\n\n30-Stock Portfolio VaR/ES Backtesting\nForecast daily 99% VaR and 97.5% ES for three $500K portfolios and backtested 751 days. EWMA was the best-calibrated model.\nRead the case study →\n\n\n\n\n\n\nExperimental design · R\n\nStimulant Dose × Outdoor Exposure\nDesigned a 3×2 factorial experiment with 150 subjects and found that one outlier drove the only near-significant result.\nRead the case study →"
+  },
+  {
+    "objectID": "index.html#at-a-glance",
+    "href": "index.html#at-a-glance",
+    "title": "Hi, I’m Jiho Kim",
+    "section": "At a glance",
+    "text": "At a glance\n\n\n751 trading days of VaR forecasts backtested\n\n\n30 stocks across 5 sectors modeled\n\n\n150 subjects in a factorial experiment\n\n\n$5K annual club budget managed"
+  },
+  {
+    "objectID": "index.html#toolkit",
+    "href": "index.html#toolkit",
+    "title": "Hi, I’m Jiho Kim",
+    "section": "Toolkit",
+    "text": "Toolkit\n\nR Python SQL Excel (PivotTables, VBA) Tableau Quarto / R Markdown Git and GitHub"
   }
 ]

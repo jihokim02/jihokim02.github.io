@@ -1,0 +1,34 @@
+---
+title: "Contact"
+---
+
+::: {.lead}
+I'm happy to talk about risk analytics roles, projects, or anything on this site. Email is the fastest way to reach me.
+:::
+
+::: {.contact-grid}
+
+::: {.contact-card}
+<i class="bi bi-envelope contact-icon"></i>
+
+### Email
+[jihokim02@gmail.com](mailto:jihokim02@gmail.com)
+:::
+
+::: {.contact-card}
+<i class="bi bi-linkedin contact-icon"></i>
+
+### LinkedIn
+[linkedin.com/in/jihokim02](https://www.linkedin.com/in/jihokim02/)
+:::
+
+::: {.contact-card}
+<i class="bi bi-github contact-icon"></i>
+
+### GitHub
+[github.com/jihokim02](https://github.com/jihokim02)
+:::
+
+:::
+
+Based in Los Angeles, CA.

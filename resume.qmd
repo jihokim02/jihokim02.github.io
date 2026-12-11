@@ -1,0 +1,11 @@
+---
+title: "Resume"
+---
+
+[Download PDF](files/resume.pdf){.btn .btn-primary download="Jiho_Kim_Resume.pdf"}
+
+::: {.resume-frame}
+<iframe src="files/resume.pdf" title="Jiho Kim resume"></iframe>
+:::
+
+If the resume does not show above, [open the PDF directly](files/resume.pdf).
