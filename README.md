@@ -1,16 +1,16 @@
 # Personal portfolio website
 
-Source code for my personal portfolio, built with [Quarto](https://quarto.org). The site is deployed on Netlify (connected to this repository) and on GitHub Pages.
+Source code for my personal portfolio, built with [Quarto](https://quarto.org). The site is deployed on Netlify, which is connected to this repository.
 
-- Live site: https://jihokim02.netlify.app (also at https://jihokim02.github.io)
-- The rendered site is in `docs/`. Both Netlify and GitHub Pages serve this folder.
+- Live site: https://jihokim02.netlify.app
+- The rendered site is in `docs/`. Netlify serves this folder.
 
 ## How to update
 
 1. Install [R](https://cran.r-project.org/), [RStudio](https://posit.co/download/rstudio-desktop/), and [Quarto](https://quarto.org/docs/get-started/).
 2. Open `portfolio.Rproj` in RStudio and edit the `.qmd` files.
 3. Render the site from the RStudio **Build** tab (**Render Website**), or run `quarto render` in the terminal. The finished site is written to `docs/`.
-4. Commit and push to GitHub. Netlify and GitHub Pages update automatically.
+4. Commit and push to GitHub. Netlify updates the site automatically.
 
 ## Project structure
 
